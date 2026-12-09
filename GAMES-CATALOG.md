@@ -100,3 +100,5 @@
 | Reading | Phonics — Short and Long Vowels | Pop It Treasure Hunt | Pop It / Treasure | `reading/pop-it-treasure-hunt/index.html` | https://olyapolyakova77.github.io/reading/pop-it-treasure-hunt/ |
 
 | Reading | Phonics — Short and Long Vowels | Frozen Gems Pop It — Winter Reading Adventure | Frozen Gems / Penguin | `reading/frozen-gems-pop-it/index.html` | https://olyapolyakova77.github.io/reading/frozen-gems-pop-it/ |
+| Grammar | Past Simple / Present Perfect | Anime Grammar Battle Arena | Anime Battle | `grammar/anime-grammar-battle-arena/index.html` | https://olyapolyakova77.github.io/grammar/anime-grammar-battle-arena/ |
+| Grammar | Was / Were | Seashell Collection — Was/Were | Seashells | `grammar/seashell-collection-was-were/index.html` | https://olyapolyakova77.github.io/grammar/seashell-collection-was-were/ |
