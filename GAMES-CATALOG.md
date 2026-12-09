@@ -102,3 +102,5 @@
 | Reading | Phonics — Short and Long Vowels | Frozen Gems Pop It — Winter Reading Adventure | Frozen Gems / Penguin | `reading/frozen-gems-pop-it/index.html` | https://olyapolyakova77.github.io/reading/frozen-gems-pop-it/ |
 | Grammar | Past Simple / Present Perfect | Anime Grammar Battle Arena | Anime Battle | `grammar/anime-grammar-battle-arena/index.html` | https://olyapolyakova77.github.io/grammar/anime-grammar-battle-arena/ |
 | Grammar | Was / Were | Seashell Collection — Was/Were | Seashells | `grammar/seashell-collection-was-were/index.html` | https://olyapolyakova77.github.io/grammar/seashell-collection-was-were/ |
+| Grammar | Present Simple — Speaking | Sky Fleet Speaking | Sky Fleet | `grammar/sky-fleet-speaking/index.html` | https://olyapolyakova77.github.io/grammar/sky-fleet-speaking/ |
+| Grammar | Quantifiers — All / Most / Some / Very Few / None | The Enchanted Garden | Crystals / Dragon | `grammar/enchanted-garden-quantifiers/index.html` | https://olyapolyakova77.github.io/grammar/enchanted-garden-quantifiers/ |
