@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winterwood Castle · Пролог</title><style>body{margin:0;display:grid;place-items:center;min-height:100svh;background:radial-gradient(ellipse at top,#266170,#0d1933);color:white;font:18px/1.5 system-ui;text-align:center}main{padding:24px}h1{font: bold clamp(32px,6vw,64px) Georgia;margin:12px}button{padding:16px 30px;background:#ffe19b;border:0;border-radius:32px;font:bold 19px system-ui;color:#172541;cursor:pointer}p{color:#d5efff}</style><main>✦　 ПРОЛОГ · V4　 ✦<h1>Winterwood Castle</h1><p id="status" role="status">Подготовка архива…</p><button disabled>Скачать ZIP</button><p>Распакуйте архив и откройте Winterwood4.html в браузере.</p></main><script>
+const b=document.querySelector('button'),msg=document.querySelector('p');
+async function start(){
+try{
+let parts=[],n=0;
+for(let i=0;i<6;i++){
+let r=await fetch('./part'+i+'.bin');if(!r.ok)throw Error();
+parts.push(await r.arrayBuffer());msg.textContent='Загружено '+(++n)+' из 6 частей';
+}
+let zip=new Blob(parts,{type:'application/zip'});
+let hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await zip.arrayBuffer())),x=>x.toString(16).padStart(2,'0')).join('');
+if(hash!=='ba8bd561604d855ef82f91053a409e39bb78dc31b78e7b1ca32a90d2b2aaf314')throw Error();
+let a=document.createElement('a');a.href=URL.createObjectURL(zip);a.download='Winterwood4.zip';document.body.append(a);b.onclick=()=>a.click();msg.textContent='Архив проверен · 16,7 МБ';
+}catch{msg.textContent='Не удалось загрузить архив';b.textContent='Повторить';b.onclick=()=>location.reload()}
+b.disabled=false}
+start()
+</script></html>
